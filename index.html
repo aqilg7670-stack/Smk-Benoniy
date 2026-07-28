@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Benoni | Laman Rasmi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        utamaBiru: '#0047AB',
+                        utamaKuning: '#FFC107',
+                        gelap: '#1e293b',
+                    },
+                    fontFamily: {
+                        sans: ['Segoe UI', 'Roboto', 'sans-serif'],
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-gradient { 
+            background: linear-gradient(135deg, #0047AB 0%, #002E6E 100%); 
+        }
+        .btn-kuning {
+            background-color: #FFC107;
+            color: #000;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .btn-kuning:hover {
+            background-color: #ffd700;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 15px 30px rgba(0,71,171,0.2); }
+        .nav-blur { backdrop-filter: blur(10px); background: rgba(255,255,255,0.9); }
+        .logo-bingkai { 
+            background: #ffffff; 
+            border-radius: 9999px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15); 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .img-fix { background-color: #f3f4f6; object-fit: cover; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-700">
+
+    <!-- Navigasi -->
+    <nav id="navbar" class="fixed w-full z-50 py-2 transition-all duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <a href="#" class="flex items-center gap-3">
+                    <img src="https://cdn.phototourl.com/free/2026-07-28-b0421510-5a43-408f-b451-d9b56a489ae7.jpg" 
+                         alt="Logo SMK Benoni" 
+                         class="w-12 h-12 rounded-full object-contain bg-white p-0.5">
+                    <span class="text-xl font-bold text-utamaBiru">SMK Benoni</span>
+                </a>
+
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex gap-8 font-medium">
+                    <a href="#utama" class="hover:text-utamaBiru">Utama</a>
+                    <a href="#tentang" class="hover:text-utamaBiru">Tentang</a>
+                    <a href="#berita" class="hover:text-utamaBiru">Berita</a>
+                    <a href="#kemudahan" class="hover:text-utamaBiru">Kemudahan</a>
+                    <a href="#hubungi" class="hover:text-utamaBiru">Hubungi</a>
+                </div>
+
+                <button id="menuBtn" class="md:hidden text-2xl text-utamaBiru">
+                    <i class="fa fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mudah Alih -->
+        <div id="menuMobile" class="hidden md:hidden bg-white w-full shadow-lg mt-3">
+            <div class="flex flex-col p-4 gap-3">
+                <a href="#utama">Utama</a><a href="#tentang">Tentang</a><a href="#berita">Berita</a><a href="#kemudahan">Kemudahan</a><a href="#hubungi">Hubungi</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bahagian Utama -->
+    <section id="utama" class="hero-gradient min-h-screen flex items-center text-white pt-20">
+        <div class="container mx-auto px-4 text-center">
+            <div class="inline-block p-6 logo-bingkai mb-8">
+                <img src="https://cdn.phototourl.com/free/2026-07-28-b0421510-5a43-408f-b451-d9b56a489ae7.jpg" 
+                     alt="Logo SMK Benoni" 
+                     class="w-48 h-48 object-contain rounded-full">
+            </div>
+            <h1 class="text-[clamp(2.5rem,6vw,4rem)] font-bold mb-4">SMK Benoni</h1>
+            <p class="text-xl mb-2 text-utamaKuning font-semibold">Pendidikan • Asas • Maju</p>
+            <p class="max-w-2xl mx-auto mb-8 text-gray-200">Sekolah Menengah Kebangsaan Benoni, Papar, Sabah — Tempat melahirkan generasi cemerlang.</p>
+            <a href="#tentang" class="inline-block btn-kuning px-10 py-4 rounded-full font-bold transition shadow-lg text-xl">
+                Ketahui Lanjut <i class="fa fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Tentang Sekolah -->
+    <section id="tentang" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-center text-utamaBiru mb-4">Tentang Kami</h2>
+            <p class="text-center text-gray-500 mb-12">Misi, Visi & Sejarah SMK Benoni</p>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://cdn.phototourl.com/free/2026-07-28-d5009974-bd5e-48a0-878f-641679a6514a.jpg" 
+                         alt="Bangunan Sekolah" 
+                         class="rounded-xl shadow-xl w-full img-fix">
+                </div>
+                <div class="space-y-4">
+                    <h3 class="text-2xl font-semibold text-gelap">Sekolah Berwawasan di Papar</h3>
+                    <p>Sekolah Menengah Kebangsaan Benoni berpegang teguh kepada semboyan <span class="font-bold text-utamaBiru">"Pendidikan Asas Maju"</span>. Kami komited menyediakan pendidikan berkualiti tinggi untuk melahirkan pelajar yang berilmu, berakhlak mulia dan berdaya saing.</p>
+                    <p>Sekolah kami juga mempunyai kebanggaan tersendiri apabila pernah dikunjungi oleh rombongan dari Jepun sebanyak <strong>dua kali</strong>, menandakan SMK Benoni diiktiraf di peringkat antarabangsa.</p>
+                    <div class="grid grid-cols-3 gap-4 text-center pt-4">
+                        <div class="bg-gray-100 p-4 rounded-lg border-t-4 border-utamaBiru">
+                            <div class="text-3xl font-bold text-utamaBiru">800+</div>
+                            <div class="text-sm text-gray-500">Pelajar</div>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg border-t-4 border-utamaBiru">
+                            <div class="text-3xl font-bold text-utamaBiru">60+</div>
+                            <div class="text-sm text-gray-500">Guru</div>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg border-t-4 border-utamaKuning">
+                            <div class="text-3xl font-bold text-utamaBiru">2</div>
+                            <div class="text-sm text-gray-500">Lawatan Jepun</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bahagian Berita Lawatan Antarabangsa -->
+    <section id="berita" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-center text-utamaBiru mb-4">Berita & Kejayaan</h2>
+            <p class="text-center text-gray-500 mb-12">Lawatan rasmi antarabangsa ke SMK Benoni</p>
+
+            <div class="bg-white rounded-xl shadow-xl p-6 md:p-10 border-t-4 border-utamaKuning">
+                <div class="text-center mb-8">
+                    <div class="text-5xl mb-3">🇯🇵</div>
+                    <h3 class="text-2xl font-bold text-utamaBiru">SMK Benoni Dikunjungi Rombongan Dari Jepun</h3>
+                    <p class="text-gray-600 mt-2">Sebanyak dua kali lawatan rasmi telah dilakukan sebagai tanda kerjasama dan pengiktirafan antarabangsa</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Gambar Lawatan Pertama -->
+                    <div class="card-hover">
+                        <img src="https://cdn.phototourl.com/free/2026-07-28-3b6fb056-2e2f-4d46-9c5d-32b05b0abb4c.jpg" 
+                             alt="Lawatan rombongan Jepun ke SMK Benoni - Kali Pertama" 
+                             class="w-full h-auto rounded-lg shadow-md mb-4 img-fix">
+                        <p class="text-center font-medium text-utamaBiru">Lawatan Rasmi Pertama</p>
+                    </div>
+                    <!-- Gambar Lawatan Kedua -->
+                    <div class="card-hover">
+                        <img src="https://cdn.phototourl.com/free/2026-07-28-12bf72ae-0d4b-4682-a877-9139a51cf9aa.jpg" 
+                             alt="Lawatan rombongan Jepun ke SMK Benoni - Kali Kedua" 
+                             class="w-full h-auto rounded-lg shadow-md mb-4 img-fix">
+                        <p class="text-center font-medium text-utamaBiru">Lawatan Rasmi Kedua</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-gray-700 space-y-3">
+                    <p>Kejayaan menerima kunjungan dari negara luar membuktikan SMK Benoni adalah institusi pendidikan yang sentiasa berkembang dan dihormati di Papar, Sabah. Melalui lawatan ini, pelajar dan guru berpeluang bertukar pandangan, berkongsi budaya serta menjalinkan hubungan persahabatan yang erat antara Malaysia dan Jepun.</p>
+                    <p>Semoga hubungan kerjasama ini terus kekal dan memberi manfaat kepada generasi pelajar pada masa hadapan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kemudahan -->
+    <section id="kemudahan" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-center text-utamaBiru mb-12">Kemudahan Sekolah</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md card-hover">
+                    <div class="w-14 h-14 bg-utamaBiru text-white rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fa fa-laptop"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Makmal Komputer</h3>
+                    <p class="text-gray-600">Peralatan terkini dan akses internet pantas untuk pembelajaran digital.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md card-hover">
+                    <div class="w-14 h-14 bg-utamaBiru text-white rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fa fa-book"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Perpustakaan</h3>
+                    <p class="text-gray-600">Koleksi buku rujukan luas dan ruang bacaan yang tenang & selesa.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md card-hover">
+                    <div class="w-14 h-14 bg-utamaBiru text-white rounded-lg flex items-center justify-center text-2xl mb-4">
+                        <i class="fa fa-futbol-o"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Padang & Gelanggang</h3>
+                    <p class="text-gray-600">Fasilitas sukan lengkap untuk perkembangan fizikal pelajar yang aktif.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hubungi -->
+    <section id="hubungi" class="py-20 bg-utamaBiru text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-center mb-12">Hubungi Kami</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="text-utamaKuning text-xl mt-1"><i class="fa fa-map-marker"></i></div>
+                        <div>
+                            <h4 class="font-semibold">Alamat</h4>
+                            <p class="text-gray-200">SMK Benoni, Peti Surat 60882, 89608 Papar, Sabah, Malaysia</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="text-utamaKuning text-xl mt-1"><i class="fa fa-phone"></i></div>
+                        <div>
+                            <h4 class="font-semibold">Telefon</h4>
+                            <p class="text-gray-200">+60 88 - 651 345</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="text-utamaKuning text-xl mt-1"><i class="fa fa-envelope"></i></div>
+                        <div>
+                            <h4 class="font-semibold">Emel</h4>
+                            <p class="text-gray-200">smkbenoni.sabah@moe.gov.my</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="space-y-4">
+                    <input type="text" placeholder="Nama Penuh" class="w-full p-4 rounded-lg bg-white/10 border border-white/20 focus:outline-none focus:ring-2 focus:ring-utamaKuning">
+                    <input type="email" placeholder="Emel" class="w-full p-4 rounded-lg bg-white/10 border border-white/20 focus:outline-none focus:ring-2 focus:ring-utamaKuning">
+                    <textarea rows="4" placeholder="Mesej..." class="w-full p-4 rounded-lg bg-white/10 border border-white/20 focus:outline-none focus:ring-2 focus:ring-utamaKuning"></textarea>
+                    <button type="submit" class="w-full btn-kuning py-4 rounded-lg font-bold transition">Hantar Mesej</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kaki Laman -->
+    <footer class="bg-gelap text-gray-400 py-8 text-center border-t-4 border-utamaKuning">
+        <p>&copy; 2026 SMK Benoni, Papar Sabah. Hak Cipta Terpelihara.</p>
+        <p class="mt-2 text-sm">Pendidikan Asas Maju</p>
+    </footer>
+
+    <!-- Skrip -->
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('nav-blur', window.scrollY > 50);
+        });
+        const menuBtn = document.getElementById('menuBtn');
+        const menuMobile = document.getElementById('menuMobile');
+        menuBtn.addEventListener('click', () => {
+            menuMobile.classList.toggle('hidden');
+        });
+        document.querySelectorAll('#menuMobile a').forEach(link => {
+            link.addEventListener('click', () => menuMobile.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>
